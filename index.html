@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>김우영 학생 성장 포트폴리오</title>
+<style>
+  :root{
+    --main:#3b6ef6; --main-dark:#274bb0; --soft:#eef3ff;
+    --accent:#ffb84d; --green:#2fb37a; --text:#242a36; --sub:#6b7480;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; font-family:"Malgun Gothic","Apple SD Gothic Neo",sans-serif;
+    background:linear-gradient(180deg,#f6f9ff 0%,#eef2fb 100%); color:var(--text);
+    line-height:1.7;
+  }
+  .wrap{max-width:900px;margin:0 auto;padding:32px 20px 60px;}
+  header{
+    background:linear-gradient(135deg,var(--main),#6a97ff);
+    color:#fff;border-radius:20px;padding:34px 30px;box-shadow:0 10px 26px rgba(59,110,246,.25);
+  }
+  header h1{margin:0 0 6px;font-size:28px;}
+  header p{margin:0;opacity:.92;font-size:15px;}
+  .meta{margin-top:16px;display:flex;flex-wrap:wrap;gap:10px;}
+  .chip{background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.35);
+    padding:6px 12px;border-radius:999px;font-size:13px;}
+  section{background:#fff;border-radius:18px;padding:26px 28px;margin-top:22px;
+    box-shadow:0 4px 14px rgba(20,40,90,.07);}
+  section h2{margin:0 0 14px;font-size:20px;color:var(--main-dark);
+    border-left:6px solid var(--main);padding-left:12px;}
+  h3{font-size:16px;margin:18px 0 6px;color:var(--main-dark);}
+  ul{margin:8px 0;padding-left:20px;}
+  li{margin:6px 0;}
+  .quote{background:var(--soft);border-radius:12px;padding:14px 16px;margin:10px 0;
+    font-size:15px;border-left:4px solid var(--main);}
+  .quote span{display:block;font-size:12px;color:var(--sub);margin-bottom:4px;}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;}
+  .card{background:var(--soft);border-radius:14px;padding:16px 18px;}
+  .card h4{margin:0 0 8px;font-size:15px;color:var(--main-dark);}
+  .card p{margin:4px 0;font-size:14px;}
+  .goal{border:2px dashed #d5e0fb;border-radius:14px;padding:16px 18px;margin:12px 0;
+    transition:.2s;cursor:pointer;background:#fff;}
+  .goal.done{background:#eafaf3;border-color:var(--green);}
+  .goal h4{margin:0 0 8px;font-size:16px;}
+  .goal .tag{font-size:12px;color:var(--sub);}
+  .checkbar{display:flex;align-items:center;gap:10px;margin-top:10px;}
+  .checkbar button{border:none;background:var(--main);color:#fff;border-radius:8px;
+    padding:7px 14px;font-size:13px;cursor:pointer;}
+  .checkbar button:hover{background:var(--main-dark);}
+  .progress{height:14px;background:#e6ecfa;border-radius:999px;overflow:hidden;margin-top:14px;}
+  .progress > div{height:100%;width:0;background:linear-gradient(90deg,var(--main),var(--green));
+    transition:width .4s ease;}
+  #progressText{font-size:14px;color:var(--sub);margin-top:8px;}
+  .cheer{background:linear-gradient(135deg,#fff3dd,#ffe6c7);border-radius:18px;
+    padding:24px 26px;margin-top:22px;border:1px solid #ffd79a;}
+  .cheer h2{border-color:var(--accent);color:#a4650d;}
+  footer{text-align:center;color:var(--sub);font-size:12px;margin-top:26px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>김우영 학생 성장 포트폴리오</h1>
+    <p>자기평가 기록을 바탕으로 만든 나만의 학습 성장 지도</p>
+    <div class="meta">
+      <span class="chip">이름: 김우영</span>
+      <span class="chip">자기평가 작성: 2026-08-17</span>
+      <span class="chip">작성 시각 12:44:43 ~ 12:45:56 (기록 기준)</span>
+    </div>
+  </header>
+
+  <section>
+    <h2>1. 내가 쓴 자기평가 기록</h2>
+    <div class="quote"><span>이번 수업에서 잘했던 내용</span>읽다가 어려운 말을 질문했다.</div>
+    <div class="quote"><span>이번 수업에서 아쉬운 내용</span>문제를 못 풀었다.</div>
+    <div class="quote"><span>다음 수업 계획</span>모르는 문제가 나오면 3번 읽고 손들기</div>
+  </section>
+
+  <section>
+    <h2>2. 현재 상태 요약</h2>
+    <p>김우영 학생은 <strong>모르는 것을 그냥 넘기지 않고 질문으로 확인하는 학습자</strong>입니다.
+    글을 읽다가 어려운 말이 나왔을 때 스스로 알아채고 질문했다는 점은, 자신의 이해 상태를 스스로 점검하는 힘이 있다는 뜻입니다.
+    또한 아쉬웠던 점을 솔직하게 적고, 그에 맞는 다음 행동(3번 읽고 손들기)까지 스스로 정했다는 점에서
+    <strong>자기 점검 → 계획 세우기</strong>의 흐름이 이미 시작되고 있습니다.
+    문제 풀이 단계에서는 아직 연습이 더 필요한 상태로, 여기가 앞으로 가장 크게 자랄 수 있는 지점입니다.</p>
+  </section>
+
+  <section>
+    <h2>3. 강점</h2>
+    <ul>
+      <li><strong>질문하는 용기</strong> — 읽다가 어려운 말이 나왔을 때 그냥 넘기지 않고 질문했습니다.</li>
+      <li><strong>자기 점검 능력</strong> — 무엇을 잘했고 무엇이 아쉬웠는지 스스로 구분해 적을 수 있습니다.</li>
+      <li><strong>구체적인 실천 계획 세우기</strong> — "3번 읽고 손들기"처럼 행동으로 옮길 수 있는 계획을 스스로 만들었습니다.</li>
+      <li><strong>솔직함</strong> — 어려웠던 점을 감추지 않고 기록했습니다. 이는 성장의 가장 빠른 출발점입니다.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>4. 성장 가능성이 있는 영역</h2>
+    <h3>영역 1. 문제 해결 과정</h3>
+    <p><strong>현재 상태:</strong> "문제를 못 풀었다"라고 기록했습니다. 문제를 끝까지 풀어내는 과정에서 도움이 더 필요한 단계입니다.</p>
+    <p><strong>추천 활동:</strong> 문제를 풀기 전에 <em>①문제에서 묻는 것 밑줄 긋기 → ②아는 것 표시하기 → ③한 줄로 풀이 계획 쓰기</em> 3단계를 적용해 보세요.</p>
+    <p><strong>기대 효과:</strong> 문제를 통째로 보지 않고 나눠서 보게 되어 "어디까지는 알겠다"는 지점이 생기고, 막히는 부분을 정확히 질문할 수 있습니다.</p>
+
+    <h3>영역 2. 어휘 이해력</h3>
+    <p><strong>현재 상태:</strong> 읽는 중 어려운 말이 나왔고, 그것을 질문으로 해결했습니다. 질문은 훌륭한 방법이며, 여기에 나만의 기록을 더하면 더 튼튼해집니다.</p>
+    <p><strong>추천 활동:</strong> '어려운 말 공책'을 만들어 하루에 어려운 낱말 1개씩 뜻과 예문을 적어보세요.</p>
+    <p><strong>기대 효과:</strong> 아는 낱말이 늘어나면 문제 지문을 읽는 속도가 빨라지고, 문제를 못 푸는 원인 중 하나가 자연스럽게 줄어듭니다.</p>
+  </section>
+
+  <section>
+    <h2>5. 맞춤 학습 방향</h2>
+    <div class="cards">
+      <div class="card">
+        <h4>학습 습관</h4>
+        <p>· 수업이 끝난 뒤 10분 동안 오늘 배운 내용 3줄로 정리하기</p>
+        <p>· 어려웠던 낱말 1개를 공책에 적고 뜻 찾아 쓰기</p>
+      </div>
+      <div class="card">
+        <h4>자기주도 학습</h4>
+        <p>· 수업 시작 전 "오늘 내가 해낼 것" 한 문장 적기</p>
+        <p>· 수업 후 자기평가에 잘한 점 1개·아쉬운 점 1개 계속 기록하기</p>
+      </div>
+      <div class="card">
+        <h4>문제 해결 능력</h4>
+        <p>· 스스로 정한 "3번 읽고 손들기" 그대로 실천하기</p>
+        <p>· 틀린 문제 다시 풀고 왜 틀렸는지 한 줄 쓰기</p>
+      </div>
+      <div class="card">
+        <h4>협업 및 의사소통</h4>
+        <p>· 이미 잘하는 '질문하기'를 하루 1번 이상 이어가기</p>
+        <p>· 내가 푼 방법을 짝에게 소리 내어 설명하기</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>6. 앞으로 한 달 실천 목표</h2>
+    <p style="font-size:14px;color:var(--sub);">목표 카드를 눌러 완료 표시를 해보세요.</p>
+
+    <div class="goal" onclick="toggle(this)">
+      <h4>목표 1. 모르는 문제가 나오면 3번 읽고 손들기</h4>
+      <p class="tag">실천 방법: 문제를 만나면 소리 없이 3번 읽고, 그래도 모르면 바로 손을 들어 질문합니다.</p>
+      <p class="tag">기대 효과: 문제를 포기하지 않는 습관이 생기고, 막힌 지점을 정확히 말할 수 있게 됩니다.</p>
+    </div>
+
+    <div class="goal" onclick="toggle(this)">
+      <h4>목표 2. '어려운 말 공책' 하루 1낱말 채우기</h4>
+      <p class="tag">실천 방법: 읽다가 모르는 낱말이 나오면 공책에 낱말·뜻·나만의 예문 한 줄을 적습니다.</p>
+      <p class="tag">기대 효과: 한 달이면 약 20~30개의 낱말이 쌓여 글과 문제를 읽기가 훨씬 수월해집니다.</p>
+    </div>
+
+    <div class="goal" onclick="toggle(this)">
+      <h4>목표 3. 틀린 문제 1개 다시 풀고 이유 쓰기</h4>
+      <p class="tag">실천 방법: 수업 후 틀린 문제 중 1개를 골라 다시 풀고, "왜 틀렸는지"를 한 줄로 적습니다.</p>
+      <p class="tag">기대 효과: 같은 실수를 반복하지 않게 되고, 스스로 풀어내는 경험이 쌓입니다.</p>
+    </div>
+
+    <div class="checkbar">
+      <button onclick="resetAll()">초기화</button>
+      <span id="progressText">완료한 목표: 0 / 3</span>
+    </div>
+    <div class="progress"><div id="bar"></div></div>
+  </section>
+
+  <div class="cheer">
+    <h2>응원 메시지</h2>
+    <p>우영아, 모르는 말이 나왔을 때 <strong>"이게 무슨 뜻이에요?"라고 손을 든 그 순간</strong>이 오늘 수업에서 가장 멋진 장면이었어요.
+    질문은 아무나 하는 게 아니라, 자기 생각을 잘 살피는 사람만 할 수 있는 일이거든요.
+    문제를 다 못 푼 날도 있지만, 우영이는 벌써 "다음엔 3번 읽고 손들자"라는 자기만의 방법을 찾아냈어요.
+    그 계획 하나면 충분합니다. 천천히, 한 문제씩. 선생님은 우영이가 스스로 답을 찾아내는 날을 기대하고 있어요! 💪</p>
+  </div>
+
+  <footer>본 포트폴리오는 김우영 학생의 자기평가 응답(2026-08-17 제출) 데이터를 기반으로 작성되었습니다.</footer>
+</div>
+
+<script>
+  function toggle(el){
+    el.classList.toggle('done');
+    update();
+  }
+  function resetAll(){
+    document.querySelectorAll('.goal').forEach(function(g){ g.classList.remove('done'); });
+    update();
+  }
+  function update(){
+    var goals = document.querySelectorAll('.goal');
+    var done = document.querySelectorAll('.goal.done').length;
+    var pct = goals.length ? (done / goals.length) * 100 : 0;
+    document.getElementById('bar').style.width = pct + '%';
+    document.getElementById('progressText').textContent = '완료한 목표: ' + done + ' / ' + goals.length;
+  }
+  update();
+</script>
+</body>
+</html>
